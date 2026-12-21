@@ -1,0 +1,74 @@
+[
+ {
+  "name": "base",
+  "note": "reference detector, b=0.45, floor 0.03, thinning 0.45 m",
+  "rmse": 0.2935447366290494,
+  "rmse_iqr": 0.2022802715739424,
+  "fails": 0,
+  "det": 5.0,
+  "tloc": 144.00000000000037
+ },
+ {
+  "name": "b=0.25",
+  "note": "smoke attenuation half as strong",
+  "rmse": 0.38307620581449175,
+  "rmse_iqr": 0.1800409811655273,
+  "fails": 0,
+  "det": 5.5,
+  "tloc": 144.00000000000037
+ },
+ {
+  "name": "b=0.70",
+  "note": "smoke attenuation 1.5x stronger",
+  "rmse": 0.45791895336291377,
+  "rmse_iqr": 0.4169621871923281,
+  "fails": 0,
+  "det": 3.5,
+  "tloc": 144.00000000000037
+ },
+ {
+  "name": "floor=0.15",
+  "note": "detector never below 15% in dense smoke",
+  "rmse": 0.2935447366290494,
+  "rmse_iqr": 0.2022802715739424,
+  "fails": 0,
+  "det": 5.0,
+  "tloc": 144.00000000000037
+ },
+ {
+  "name": "cap=2.5",
+  "note": "smoke attenuation capped at c=2.5 instead of 2.0",
+  "rmse": 0.2935447366290494,
+  "rmse_iqr": 0.2022802715739424,
+  "fails": 0,
+  "det": 5.0,
+  "tloc": 144.00000000000037
+ },
+ {
+  "name": "thin=0.90 m",
+  "note": "detections thinned twice as hard",
+  "rmse": 0.6892927954297211,
+  "rmse_iqr": 0.6075509825224854,
+  "fails": 1,
+  "det": 5.0,
+  "tloc": 143.00000000000043
+ },
+ {
+  "name": "thin=0.25 m",
+  "note": "detections thinned half as hard",
+  "rmse": 0.3243602471737028,
+  "rmse_iqr": 0.4260437517831969,
+  "fails": 0,
+  "det": 6.5,
+  "tloc": 152.99999999999986
+ },
+ {
+  "name": "range=6 m",
+  "note": "range penalty taken at 6 m instead of 8 m",
+  "rmse": 0.3114120715399471,
+  "rmse_iqr": 0.19334660411849355,
+  "fails": 0,
+  "det": 4.5,
+  "tloc": 144.00000000000037
+ }
+]

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the accompanying article."
+type: software
+title: "BPDC: belief-propagated forecast risk planning for fire inspection robots - simulation artefact"
+authors:
+  - family-names: Huo
+    given-names: Xiaoyu
+    affiliation: "School of Intelligent Manufacturing, Zhengzhou University of Economics and Management, Zhengzhou, China"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+abstract: >-
+  Simulation code, per-seed results, table and figure scripts and manuscript sources for the
+  Applied Sciences submission on uncertainty-propagated fire belief mapping and dose-constrained
+  predictive risk planning for autonomous inspection robots in high-rise buildings.
+keywords:
+  - fire inspection robot
+  - source belief
+  - advection-diffusion
+  - risk-aware planning
+  - dose constraint
