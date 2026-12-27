@@ -1,0 +1,12 @@
+% Operating characteristics of the simulated detection channel (model-implied).
+\begin{tabular}{lcccccc}
+\hline
+stratum & $n$ & precision & recall & AP$_{\rm flame}$ & AP$_{\rm smoke}$ & mAP@0.50 \\
+\hline
+clear ($>10$\,m, $\tau<0.6$) & 98 & 1.000 & 0.806 & 0.727 & 0.818 & 0.773 \\
+light ($5$--$10$\,m, $0.6\le\tau<1.3$) & 99 & 0.988 & 0.808 & 0.727 & 0.818 & 0.773 \\
+heavy ($<5$\,m, $\tau\ge1.3$) & 87 & 0.983 & 0.655 & 0.727 & 0.636 & 0.682 \\
+\hline
+all & 284 & 0.991 & 0.739 & 0.727 & 0.727 & 0.727 \\
+\hline
+\end{tabular}

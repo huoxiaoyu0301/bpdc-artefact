@@ -1,0 +1,156 @@
+{
+ "ci": [
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 20,
+   "delta": -40.27423261648174,
+   "lo": -53.98865151789241,
+   "hi": -22.20918764651823,
+   "p_holm": 0.016275405883789062
+  },
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": -8.350888430168354,
+   "lo": -18.20535891645413,
+   "hi": 1.875557731637342,
+   "p_holm": 0.247650146484375
+  },
+  {
+   "scene": "room",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": 14.210047807134197,
+   "lo": 1.31432443618361,
+   "hi": 27.234140449437607,
+   "p_holm": 0.04717826843261719
+  },
+  {
+   "scene": "corridor",
+   "comp": "FR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": 3.2102763685604905,
+   "lo": -2.0453796756987077,
+   "hi": 6.98860575893946,
+   "p_holm": 0.03833770751953125
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": 29.33128013447247,
+   "lo": 13.581312209665308,
+   "hi": 49.463674057366156,
+   "p_holm": 0.0013427734375
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose_peak",
+   "n": 20,
+   "delta": 52.64508024527967,
+   "lo": 25.94538497703056,
+   "hi": 92.85118349767001,
+   "p_holm": 0.004278850625690617
+  },
+  {
+   "scene": "corridor",
+   "comp": "IR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": 9.344992569104443,
+   "lo": 1.002916783770016,
+   "hi": 20.207942594524457,
+   "p_holm": 0.013898849487304688
+  }
+ ],
+ "stability": [
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 8,
+   "delta": -35.105038919737076,
+   "p_raw": 0.078125
+  },
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 10,
+   "delta": -39.77181677372884,
+   "p_raw": 0.01953125
+  },
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 12,
+   "delta": -39.939769327942265,
+   "p_raw": 0.0048828125
+  },
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 15,
+   "delta": -41.3886836149379,
+   "p_raw": 0.00201416015625
+  },
+  {
+   "scene": "room",
+   "comp": "FR",
+   "outcome": "dose_peak",
+   "n": 20,
+   "delta": -40.27423261648174,
+   "p_raw": 0.0023250579833984375
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 8,
+   "delta": 26.83810777200233,
+   "p_raw": 0.015625
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 10,
+   "delta": 21.63798928565523,
+   "p_raw": 0.048828125
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 12,
+   "delta": 17.95565456172608,
+   "p_raw": 0.02099609375
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 15,
+   "delta": 24.58164346663001,
+   "p_raw": 0.00335693359375
+  },
+  {
+   "scene": "corridor",
+   "comp": "SR",
+   "outcome": "dose",
+   "n": 20,
+   "delta": 29.33128013447247,
+   "p_raw": 0.0001678466796875
+  }
+ ]
+}

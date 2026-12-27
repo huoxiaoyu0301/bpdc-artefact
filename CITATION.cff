@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the accompanying article."
+type: software
+title: "BPDC: belief-fed predictive risk-field control with a receding-horizon dose barrier for fire-inspection robots - simulation artefact"
+authors:
+  - family-names: Huo
+    given-names: Xiaoyu
+    affiliation: "School of Intelligent Manufacturing, Zhengzhou University of Economics and Management, Zhengzhou, China"
+  - family-names: Liu
+    given-names: Lei
+    affiliation: "School of Intelligent Manufacturing, Zhengzhou University of Economics and Management, Zhengzhou, China"
+  - family-names: Wang
+    given-names: Shuangling
+    affiliation: "School of Intelligent Manufacturing, Zhengzhou University of Economics and Management, Zhengzhou, China"
+version: 1.1.0
+date-released: 2026-12-27
+license: MIT
+abstract: >-
+  Simulation code, per-seed results, table and figure scripts and manuscript sources for the
+  Measurement and Control submission on a belief-fed predictive risk field with a receding-horizon
+  dose barrier for fire-inspection robots in high-rise buildings. Includes the 20-seed 2-D
+  campaign, the five-seed 3-D transport case, the paired 10-seed ablation, the door-exchange
+  sensitivity and the paired bootstrap analysis.
+keywords:
+  - fire-inspection robot
+  - model predictive control
+  - predictive risk field
+  - source belief
+  - smoke transport
+  - dose barrier
+  - negative results
